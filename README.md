@@ -2,7 +2,8 @@
 
 Static, single-page site with a retro-modern look: paper and ink colours, one orange accent, and a Three.js hero (an endless wireframe highway rendered at low resolution through a 2-tone ordered dither).
 
-**Live:** https://ishwor-khadka.github.io/tesseract/
+**Live:** https://hypeerlane.netlify.app
+
 
 ## Structure
 
