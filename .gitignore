@@ -3,4 +3,4 @@ node_modules/
 .preview/
 hyperlane-site.bundle
 hyperlane-site.zip
-hyperlane-upload.zip
+hyperlane-*.zip
