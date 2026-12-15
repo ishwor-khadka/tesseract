@@ -1,0 +1,22 @@
+{
+  "name": "hyperlane-site",
+  "version": "1.0.0",
+  "description": "Hyperlane software development studio website",
+  "scripts": {
+    "build": "esbuild src/hero.js --bundle --minify --format=esm --target=es2020 --outfile=assets/hero.js",
+    "serve": "python3 -m http.server 8080"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ishwor-khadka/tesseract.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ishwor-khadka/tesseract/issues"
+  },
+  "homepage": "https://github.com/ishwor-khadka/tesseract#readme",
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.187.0"
+  },
+  "private": true
+}
