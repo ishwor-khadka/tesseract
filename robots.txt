@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ishwor-khadka.github.io/tesseract/sitemap.xml
